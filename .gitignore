@@ -23,3 +23,6 @@ install_manifest.txt
 
 # Clangd cache
 .cache/
+
+/UrlShortener
+/urls.txt
